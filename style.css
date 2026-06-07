@@ -28,6 +28,7 @@ html{
     width:min(1200px,90%);
     margin: 0 auto;
     height: 100%;
+    overflow-x: hidden;
 }
 a{
     text-decoration: none;
@@ -861,9 +862,6 @@ footer .social a:hover {
     }
 
     .imageShow .image { max-height: 400px; }
-    .offers .container{ 
-        grid-template-columns: 1fr; 
-    }
     .offers .cards{
         grid-template-columns: 1fr;
     }
@@ -875,7 +873,6 @@ footer .social a:hover {
     .comments .comentBox{
         grid-template-columns:1fr;
     }
-    .contact-inner { grid-template-columns: 1fr; gap: 2rem; }
     .footerGrid{
         grid-template-columns:1fr 1fr;
     }
@@ -903,5 +900,11 @@ cta */
     .info{ flex-direction: column; gap: 1.5rem; }
     .products .cards{
         grid-template-columns:1fr;
+    }
+    .locationSup{
+        margin-top: 3rem !important;
+    }
+    .actionBtns{
+        margin-bottom: 3rem !important;
     }
 }
